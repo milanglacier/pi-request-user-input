@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+
+- Removed the three-question limit from `request_user_input` so the model can ask any number of questions in one call.
+
 ## [0.2.0] - 2026-10-28
 
 ### Added

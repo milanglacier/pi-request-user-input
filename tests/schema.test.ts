@@ -43,10 +43,10 @@ describe("RequestUserInputSchema under Pi's validation", () => {
 		expect(validate({ questions: [] })).toMatchObject({ ok: false, error: expect.stringContaining("questions") });
 	});
 
-	test("rejects more than three questions", () => {
+	test("accepts more than three questions", () => {
 		const questions = Array.from({ length: 4 }, (_, index) => ({ ...question, id: `q${index}` }));
 
-		expect(validate({ questions })).toMatchObject({ ok: false, error: expect.stringContaining("questions") });
+		expect(validate({ questions })).toEqual({ ok: true, value: { questions } });
 	});
 
 	test("rejects unknown properties and missing required fields", () => {

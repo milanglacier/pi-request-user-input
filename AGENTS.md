@@ -7,7 +7,7 @@ flag control whether the tool is enabled.
 
 ## Tool contract
 
-- The model supplies one to three questions. Every question must have a unique
+- The model supplies one or more questions. Every question must have a unique
   non-empty `id`; `options` is optional and may be empty.
 - Questions with options use `ctx.ui.select`; open-ended questions and the
   `Other` branch use `ctx.ui.input`.

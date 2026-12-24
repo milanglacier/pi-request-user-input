@@ -34,8 +34,7 @@ export const RequestUserInputQuestionSchema = Type.Object(
 export const RequestUserInputSchema = Type.Object(
 	{
 		questions: Type.Array(RequestUserInputQuestionSchema, {
-			description: "Questions to show the user. Prefer 1 and do not exceed 3.",
-			maxItems: 3,
+			description: "Questions to show the user.",
 			minItems: 1,
 		}),
 	},

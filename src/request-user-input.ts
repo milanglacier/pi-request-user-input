@@ -274,7 +274,7 @@ export type RequestUserInputTool = ToolDefinition<typeof RequestUserInputSchema,
 
 export function createRequestUserInputTool(): RequestUserInputTool {
 	return {
-		description: "Request user input for one to three short questions and wait for the response.",
+		description: "Request user input for one or more short questions and wait for the response.",
 		async execute(
 			_toolCallId,
 			params,

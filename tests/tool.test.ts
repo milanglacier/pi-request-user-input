@@ -57,7 +57,7 @@ describe("request_user_input tool definition", () => {
 		expect(tool.name).toBe("request_user_input");
 		expect(tool.label).toBe("request_user_input");
 		expect(tool.description).toBe(
-			"Request user input for one to three short questions and wait for the response.",
+			"Request user input for one or more short questions and wait for the response.",
 		);
 		expect(tool.parameters).toBe(RequestUserInputSchema);
 		expect(tool.exposure).toBe("model-only");

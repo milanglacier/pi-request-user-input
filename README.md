@@ -1,6 +1,6 @@
 # `@milanglacier/pi-request-user-input`
 
-> Let the model ask you one to three short questions.
+> Let the model ask you short questions.
 
 This extension registers the `request_user_input` tool. It gives the model a
 structured way to ask clarifying questions and wait for your answers before
@@ -20,7 +20,7 @@ pi install git:github.com/milanglacier/pi-request-user-input
 
 ## How it works
 
-The model can call `request_user_input` with one to three questions. Each
+The model can call `request_user_input` with one or more questions. Each
 question can be open-ended or include multiple-choice options:
 
 - **Open-ended:** pi shows a text input dialog.
